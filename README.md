@@ -9,10 +9,9 @@
 <br>
 
 ```bash
-$ whoami
 dion@yunandaacy
 
-$ cat profile.txt
+
 nama      : Dion Yunanda Adrystyawan Putra
 kampus    : Telkom University Surabaya
 prodi     : S1 Teknologi Informasi
@@ -86,13 +85,6 @@ Praktikum konfigurasi server DNS lokal, mulai dari pembuatan record, pembuatan k
 </td>
 </tr>
 </table>
-
-## 📊 Statistik GitHub
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=yunandaacy&show_icons=true&theme=tokyonight&hide_border=true" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yunandaacy&layout=compact&theme=tokyonight&hide_border=true" />
 
 </div>
 
